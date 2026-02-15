@@ -1,0 +1,93 @@
+2026-02-15 14:11:13,186 - train_model - INFO - Eðitim süreci baþlatýldý...
+2026-02-15 14:11:13,216 - train_model - INFO - Veri yüklendi: data/processed/featured_data.csv
+2026-02-15 14:11:13,225 - train_model - INFO - Model eðitiliyor (Recall Odaklý)...
+2026-02-15 14:11:18,944 - train_model - INFO - Performans analizi tamamlandý. Metrikler loglanýyor.
+2026-02-15 14:11:18,944 - train_model - INFO - 
+Arýza: TWF | Recall: %10.00 | F1: %10.53
+2026-02-15 14:11:18,944 - train_model - INFO - 
+Arýza: HDF | Recall: %89.66 | F1: %91.23
+2026-02-15 14:11:18,965 - train_model - INFO - 
+Arýza: PWF | Recall: %100.00 | F1: %100.00
+2026-02-15 14:11:18,972 - train_model - INFO - 
+Arýza: OSF | Recall: %93.75 | F1: %96.77
+2026-02-15 14:11:18,976 - train_model - INFO - 
+Arýza: RNF | Recall: %0.00 | F1: %0.00
+2026-02-15 14:11:19,138 - train_model - INFO - Model baþarýyla kaydedildi: models/maintenance_model.pkl
+2026-02-15 14:25:20,959 - model_predictor - INFO - Model baþarýyla yüklendi: models/maintenance_model.pkl
+2026-02-15 14:25:20,959 - api_main - INFO - API ve Model Servisi baþarýyla hazýrlandý.
+2026-02-15 14:28:11,080 - api_main - INFO - Tahmin isteði alýndý: {'type': 'L', 'air_temperature_k': 300.1, 'process_temperature_k': 310.5, 'rotational_speed_rpm': 1400, 'torque_nm': 55.2, 'tool_wear_min': 210}
+2026-02-15 16:44:06,056 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 75.0, 'Process_temperature': 85.0, 'Rotational_speed': 1500.0, 'Torque': 40.0, 'Tool_wear': 50.0}
+2026-02-15 16:44:06,056 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 16:44:17,369 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 81.34, 'Process_temperature': 91.34, 'Rotational_speed': 1500.0, 'Torque': 40.0, 'Tool_wear': 50.0}
+2026-02-15 16:44:17,371 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 16:59:30,375 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 30.0, 'Process_temperature': 45.4, 'Rotational_speed': 1500.0, 'Torque': 40.0, 'Tool_wear': 50.0}
+2026-02-15 16:59:30,379 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 16:59:44,688 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 30.0, 'Process_temperature': 57.01, 'Rotational_speed': 1500.0, 'Torque': 14.92, 'Tool_wear': 53.0}
+2026-02-15 16:59:44,689 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 16:59:51,822 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 30.0, 'Process_temperature': 57.01, 'Rotational_speed': 1500.0, 'Torque': 12.34, 'Tool_wear': 69.0}
+2026-02-15 16:59:51,823 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 16:59:59,429 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 30.0, 'Process_temperature': 80.66, 'Rotational_speed': 1500.0, 'Torque': 11.25, 'Tool_wear': 69.0}
+2026-02-15 16:59:59,430 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 17:00:05,157 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 30.0, 'Process_temperature': 80.66, 'Rotational_speed': 1500.0, 'Torque': 11.25, 'Tool_wear': 115.0}
+2026-02-15 17:00:05,159 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 17:00:08,684 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 30.0, 'Process_temperature': 103.44, 'Rotational_speed': 1500.0, 'Torque': 11.25, 'Tool_wear': 115.0}
+2026-02-15 17:00:08,684 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 17:00:17,536 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 59.27, 'Process_temperature': 103.44, 'Rotational_speed': 1500.0, 'Torque': 11.25, 'Tool_wear': 115.0}
+2026-02-15 17:00:17,537 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 17:00:21,753 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 59.27, 'Process_temperature': 103.44, 'Rotational_speed': 1500.0, 'Torque': 6.24, 'Tool_wear': 115.0}
+2026-02-15 17:00:21,754 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 17:00:25,220 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 59.27, 'Process_temperature': 103.44, 'Rotational_speed': 1500.0, 'Torque': 6.24, 'Tool_wear': 249.0}
+2026-02-15 17:00:25,220 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 17:00:29,482 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 59.27, 'Process_temperature': 103.44, 'Rotational_speed': 1500.0, 'Torque': 2.17, 'Tool_wear': 249.0}
+2026-02-15 17:00:29,483 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 17:00:33,785 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 59.27, 'Process_temperature': 103.44, 'Rotational_speed': 1500.0, 'Torque': 2.17, 'Tool_wear': 249.0}
+2026-02-15 17:00:33,786 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 17:00:43,637 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 59.27, 'Process_temperature': 103.44, 'Rotational_speed': 1500.0, 'Torque': 2.17, 'Tool_wear': 249.0}
+2026-02-15 17:00:43,638 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 17:00:48,601 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 100.0, 'Process_temperature': 110.0, 'Rotational_speed': 1500.0, 'Torque': 2.17, 'Tool_wear': 249.0}
+2026-02-15 17:00:48,602 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 17:00:51,211 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 100.0, 'Process_temperature': 110.0, 'Rotational_speed': 1500.0, 'Torque': 2.17, 'Tool_wear': 300.0}
+2026-02-15 17:00:51,213 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 17:00:54,202 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 100.0, 'Process_temperature': 110.0, 'Rotational_speed': 1500.0, 'Torque': 2.17, 'Tool_wear': 115.0}
+2026-02-15 17:00:54,202 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 17:00:57,213 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 100.0, 'Process_temperature': 110.0, 'Rotational_speed': 1500.0, 'Torque': 0.0, 'Tool_wear': 115.0}
+2026-02-15 17:00:57,214 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 17:02:05,880 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 100.0, 'Process_temperature': 110.0, 'Rotational_speed': 1500.0, 'Torque': 4.61, 'Tool_wear': 213.0}
+2026-02-15 17:02:05,882 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 17:02:08,992 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 100.0, 'Process_temperature': 110.0, 'Rotational_speed': 1500.0, 'Torque': 4.61, 'Tool_wear': 282.0}
+2026-02-15 17:02:08,994 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 17:02:10,996 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 100.0, 'Process_temperature': 110.0, 'Rotational_speed': 1500.0, 'Torque': 4.61, 'Tool_wear': 297.0}
+2026-02-15 17:02:10,998 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 17:02:14,828 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 100.0, 'Process_temperature': 65.8, 'Rotational_speed': 1500.0, 'Torque': 4.61, 'Tool_wear': 297.0}
+2026-02-15 17:02:14,829 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 17:02:17,040 - api_main - INFO - Tahmin isteði alýndý: {'Air_temperature': 27.38, 'Process_temperature': 65.8, 'Rotational_speed': 1500.0, 'Torque': 4.61, 'Tool_wear': 297.0}
+2026-02-15 17:02:17,043 - model_predictor - ERROR - Tahmin sýrasýnda hata: 'type'
+2026-02-15 19:24:07,705 - train_model - INFO - Eðitim süreci baþlatýldý...
+2026-02-15 19:24:07,743 - train_model - INFO - Veri yüklendi: data/processed/featured_data.csv
+2026-02-15 19:24:07,771 - train_model - INFO - Model eðitiliyor (Recall Odaklý)...
+2026-02-15 19:24:15,153 - train_model - INFO - Performans analizi tamamlandý. Metrikler loglanýyor.
+2026-02-15 19:24:15,160 - train_model - INFO - 
+Arýza: TWF | Recall: %10.00 | F1: %10.53
+2026-02-15 19:24:15,169 - train_model - INFO - 
+Arýza: HDF | Recall: %89.66 | F1: %91.23
+2026-02-15 19:24:15,179 - train_model - INFO - 
+Arýza: PWF | Recall: %100.00 | F1: %100.00
+2026-02-15 19:24:15,185 - train_model - INFO - 
+Arýza: OSF | Recall: %93.75 | F1: %96.77
+2026-02-15 19:24:15,187 - train_model - INFO - 
+Arýza: RNF | Recall: %0.00 | F1: %0.00
+2026-02-15 19:24:15,459 - train_model - INFO - Model baþarýyla kaydedildi: models/maintenance_model.pkl
+2026-02-15 19:25:57,322 - evaluate_model - INFO - Model deðerlendirme süreci baþlatýldý...
+2026-02-15 19:32:19,786 - train_model - INFO - Eðitim süreci baþlatýldý (Sadece 5 Feature)...
+2026-02-15 19:32:19,815 - train_model - INFO - Veri yüklendi: data/processed/featured_data.csv
+2026-02-15 19:32:19,824 - train_model - INFO - Model eðitiliyor...
+2026-02-15 19:32:26,907 - train_model - INFO - Performans analizi tamamlandý.
+2026-02-15 19:32:26,907 - train_model - INFO - Arýza: TWF | Recall: %0.00 | F1: %0.00
+2026-02-15 19:32:26,939 - train_model - INFO - Arýza: HDF | Recall: %68.97 | F1: %75.47
+2026-02-15 19:32:26,945 - train_model - INFO - Arýza: PWF | Recall: %84.62 | F1: %91.67
+2026-02-15 19:32:26,948 - train_model - INFO - Arýza: OSF | Recall: %62.50 | F1: %71.43
+2026-02-15 19:32:26,956 - train_model - INFO - Arýza: RNF | Recall: %0.00 | F1: %0.00
+2026-02-15 19:32:27,229 - train_model - INFO - Model baþarýyla kaydedildi: models/maintenance_model.pkl
+2026-02-15 19:50:56,515 - evaluate_model - INFO - Model deðerlendirme süreci baþlatýldý...
+2026-02-15 19:52:08,687 - evaluate_model - INFO - Model deðerlendirme süreci baþlatýldý (5 Feature)...
+2026-02-15 19:52:12,922 - evaluate_model - INFO - Deðerlendirme tamamlandý.

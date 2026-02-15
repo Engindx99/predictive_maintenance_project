@@ -1,0 +1,21 @@
+services:
+  # Yapay Zeka Modelimiz (Backend)
+  backend:
+    build: .
+    ports:
+      - "8000:8000"
+    container_name: machine-health-api
+
+  # Web Arayüzümüz (Frontend)
+  frontend:
+    image: python:3.10-slim
+    volumes:
+      - .:/app
+    working_dir: /app
+    # app.py dosyanın src/ui içinde olduğunu varsayıyoruz
+    command: sh -c "pip install streamlit requests && streamlit run src/ui/app.py --server.port 8501 --server.address 0.0.0.0"
+    ports:
+      - "8501:8501"
+    depends_on:
+      - backend
+    container_name: machine-health-ui
